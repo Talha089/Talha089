@@ -16,6 +16,6 @@ Most of this code is in private client repositories. I'm happy to walk through t
 
 ## Find me
 
-[Portfolio](https://vision-engineer-port.lovable.app) · [LinkedIn](https://www.linkedin.com/in/talha-fullstack) · [Book a call](https://calendly.com/talhajavaidmalik2/30min)
+[Portfolio](https://vision-engineer-port.lovable.app) · [LinkedIn](https://www.linkedin.com/in/talha-fullstack) · [Book a call](https://calendly.com/talhajavaidmalik2)
 
 Open to remote AI engineering roles and contracts.
