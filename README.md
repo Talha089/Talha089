@@ -10,6 +10,12 @@ I'm a Senior AI Engineer based in Pakistan. I build AI features and the backends
 
 Most of this code is in private client repositories. I'm happy to walk through the architecture.
 
+## Open source
+
+Merged fixes in [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14216), its resolvers package ([#938](https://github.com/react-hook-form/resolvers/pull/938), [#939](https://github.com/react-hook-form/resolvers/pull/939)) and [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7824).
+
+[See all my merged pull requests](https://github.com/search?q=author%3ATalha089+is%3Apr+is%3Amerged+created%3A%3E2026-12-20&type=pullrequests)
+
 ## Before that
 
 8 years in software, including 5 building full-stack products and mentoring developers at Softtik Technologies.
